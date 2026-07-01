@@ -1,9 +1,8 @@
-import 'package:flutter/widgets.dart';
-
 class AppRadius {
   AppRadius._();
 
-  static const BorderRadius small = BorderRadius.all(Radius.circular(8));
-  static const BorderRadius medium = BorderRadius.all(Radius.circular(16));
-  static const BorderRadius large = BorderRadius.all(Radius.circular(24));
+  static const double sm = 8;
+  static const double md = 12;
+  static const double lg = 16;
+  static const double xl = 24;
 }

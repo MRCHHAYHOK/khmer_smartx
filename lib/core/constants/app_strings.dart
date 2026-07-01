@@ -1,8 +1,11 @@
 class AppStrings {
   AppStrings._();
 
-  static const String appName = 'Khmer SmartX';
-  static const String splashTitle = 'Welcome to Khmer SmartX';
+  static const String appName = 'KhmerSmartX';
+  static const String welcome = 'Welcome';
+  static const String searchHint = 'Search tools...';
+
+  static const String splashTitle = 'Welcome to KhmerSmartX';
   static const String homeTitle = 'Home';
   static const String qrTitle = 'QR Scanner';
   static const String pdfTitle = 'PDF Reader';

@@ -76,17 +76,17 @@ flutter:
   # the material Icons class.
   uses-material-design: true
 
-  assets:
-    - assets/images/
-    - assets/icons/
-    - assets/animations/
+  # assets:
+  #   - assets/images/
+  #   - assets/icons/
+  #   - assets/animations/
 
-  fonts:
-    - family: Inter
-      fonts:
-        - asset: assets/fonts/Inter-Regular.ttf
-    - family: NotoSansKhmer
-      fonts:
-        - asset: assets/fonts/NotoSansKhmer-Regular.ttf
+  # fonts:
+  #   - family: Inter
+  #     fonts:
+  #       - asset: assets/fonts/Inter-Regular.ttf
+  #   - family: NotoSansKhmer
+  #     fonts:
+  #       - asset: assets/fonts/NotoSansKhmer-Regular.ttf
 
-  # The above asset paths are ready to use once the font files are added.
+  # The above asset paths are commented out until those files are added.
