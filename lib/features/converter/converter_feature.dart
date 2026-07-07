@@ -1,0 +1,3 @@
+class ConverterFeature {
+  const ConverterFeature();
+}

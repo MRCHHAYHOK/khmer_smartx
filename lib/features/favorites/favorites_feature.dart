@@ -1,0 +1,3 @@
+class FavoritesFeature {
+  const FavoritesFeature();
+}

@@ -1,0 +1,3 @@
+class CurrencyFeature {
+  const CurrencyFeature();
+}
